@@ -1,1 +1,0 @@
-# SILENTTRINITY Stager Delivery
