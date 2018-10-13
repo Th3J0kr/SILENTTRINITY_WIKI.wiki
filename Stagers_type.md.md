@@ -1,1 +1,1 @@
-# Stagers to connect back to SILENTTRINITY Server
+# Connecting back to SILENTTRINITY Server
