@@ -2,7 +2,7 @@
 1. [[Home]]
 
 # Setup / Install
-1. [[Server]](Server_home.md)
+1. [Server](Server_home.md)
     - [[Linux]]
     - [[Windows]]
 
