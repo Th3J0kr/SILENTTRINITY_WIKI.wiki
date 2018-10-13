@@ -16,6 +16,8 @@
 # Stagers
 1. [[Types]]
 
+2. [STVenom](Generating-stagers.md)
+
 2. [[Delivery]]
 
 # Modules
