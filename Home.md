@@ -1,1 +1,1 @@
-Welcome to the SILENTTRINITY_WIKI wiki!
+Welcome to the SILENTTRINITY wiki!
