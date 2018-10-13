@@ -2,16 +2,16 @@
 1. [[Home]]
 
 # Setup / Install
-1. [Server](Server_home.md)
-    - [Linux](Linux_server.md)
-    - [Windows](Windows_server.md)
+1. [Server]
+    - [Linux]
+    - [Windows]
 
 # Listeners
-1. [Type](Listeners_type.md)
+1. [Listeners]
 
-2. [Options](Listeners_options.md)
+2. [Options]
 
-3. [Managing](Listeners_manage.md)
+3. [Managing]
 
 # Stagers
 1. [Types](Stagers_type.md)
