@@ -2,9 +2,9 @@
 1. [[Home]]
 
 # Setup / Install
-1. [Server]
-    - [Linux]
-    - [Windows]
+1. [[Server]]
+    - [[Linux]
+    - [[Windows]
 
 # Listeners
 1. [Listeners]
