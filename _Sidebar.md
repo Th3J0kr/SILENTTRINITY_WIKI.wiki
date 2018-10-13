@@ -41,7 +41,19 @@
 2. Delivery
 
 # Modules
-1. To Do
+1. Overview
+
+2. Attacks
+    1. excelshellinject
+    2. execute-assembly
+    3. internalmonologue
+    4. mimikatz
+    5. msgbox
+    6. msilshellexec
+    7. powershell
+    8. safetykatz
+    9. shell
+
 
 # Sessions
 1. To Do
