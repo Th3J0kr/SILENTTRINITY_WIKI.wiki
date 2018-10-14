@@ -9,19 +9,19 @@
 # Listeners
 1. [[Listeners]]
 
-2. [[Options]]
+2. [[Listener Options]]
 
-3. [[Managing]]
+3. [[Managing Listeners]]
 
 # Stagers
-1. [[Types]]
+1. [[Stager Types]]
 
 2. [[ST Venom]]
 
-2. [[Delivery]]
+2. [[Delivering Stagers]]
 
 # Modules
-1. [[Overview]]
+1. [[Module Overview]]
 
 2. [[Attacks]]
 
