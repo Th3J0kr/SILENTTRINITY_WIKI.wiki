@@ -1,1 +1,1 @@
-## Getting your stager to the targer
+## Getting your stager to the target
